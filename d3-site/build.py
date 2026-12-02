@@ -695,7 +695,7 @@ def layout(p, title, desc, body, crumbs=None, ld=(), data=None, og_img='og.jpg',
 <main id="main-content">
 {body}
 </main>
-{'' if p.route == 'ucretsiz-goc-analizi' else f'<a class="usa-button ap-fab" href="{p.u("ucretsiz-goc-analizi")}" data-fab>{p.icon("chat")}Ücretsiz analiz</a>'}
+{'' if p.route == 'ucretsiz-goc-analizi' else f'<a class="usa-button ap-fab" href="{p.u("ucretsiz-goc-analizi")}" data-fab>{p.icon("chat")}Bize ulaş</a>'}
 <footer class="usa-footer usa-footer--big">
   <div class="grid-container usa-footer__return-to-top"><a href="#">Başa dön</a></div>
   <div class="usa-footer__primary-section"><div class="grid-container"><div class="grid-row grid-gap">
