@@ -1,0 +1,44 @@
+# AvrupaPro
+
+> AvrupaPro, Almanya’ya taşınma ve çalışma süreçlerinde uzmanlaşmış bir danışmanlık platformudur. Almanya’da çalışma ya da yaşama hedefi olanlara mesleki denklik, iş bulma (vasıflı işçi), vize başvurusu ve Alman standartlarında CV (Lebenslauf) hazırlama hizmetleri sunar. Site Türkçedir, fiyatlar € ile verilir.
+
+- Ön görüşme Ankara ofisinde ya da online yapılabilir.
+- Net fiyat ücretsiz ön görüşmeden sonra yazılı teklifle verilir; aşamaya göre bölünebilen planlar vardır.
+
+## Hizmetler
+- [Paketler ve fiyatlar](https://avrupapro.com/hizmetler/): 100 € ile 5.500 € arası paketler
+- [Mesleki denklik](https://avrupapro.com/hizmetler/mesleki-denklik/): düzenlenmiş meslek 1.200 €, düzenlenmemiş meslek 1.000 €; belgelerin toplanması, kontrolü, doğru kuruma yönlendirme, başvuru takibi
+- [İşe yerleştirme](https://avrupapro.com/hizmetler/ise-yerlestirme/): 5.500 €; profil analizi, Alman standartlarında CV ve ön yazı, başvuru yönetimi, mülakat koçluğu, teklif ve sözleşme danışmanlığı
+- [Fırsat Kartı (Chancenkarte)](https://avrupapro.com/hizmetler/firsat-karti/): 1.000 €; başvuru formu, gerekli belge listesi, profesyonel başvuru desteği
+- CV ve motivasyon mektubu (Almanca, Europass): 150 €. Kişiye özel yol haritası / göç mentörlüğü: 100 €. Diploma denkliği: 600 €. Dil kursu vizesi: 1.500 €.
+
+## Bilgiler
+- Denklik şart olan meslekler: sağlık (doktor, hemşire, fizyoterapist vb.), eğitim (öğretmen, pedagog), hukuk (avukat, noter), imza yetkisi gerektiren mühendislik ve mimarlık. Düzenlenmemiş mesleklerde zorunlu değil, işe alımda avantaj sağlar.
+- Denklik: yetkili kurum en geç bir ayda eksik belgeyi bildirir; belgeler tamamlanınca yasal karar süresi üç aydır (bir kez uzatılabilir). Süre meslek, eyalet ve belge hazırlığına göre değişir.
+- Süreci başlatmak için Almanca şart değildir; meslek ve vize türüne göre B1-B2 gerekebilir. Hemşirelikte meslek izni için B2, Fırsat Kartı puan yolunda en az A1 Almanca (ya da B2 İngilizce) istenir.
+- Tam süreç beş aşamadır: ücretsiz göç analizi, mesleki denklik, CV ve iş başvuruları, vize dosyası, Almanya’da işe başlama.
+- Mavi Kart iş teklifi olan üniversite mezunları içindir (2026 eşiği yıllık brüt 50.700 €, bazı durumlarda 45.934,20 €); Fırsat Kartı iş sözleşmesi olmadan iş aramak içindir (en az 6 puan ya da tam denklik, aylık 1.091 € geçim kanıtı, en fazla 1 yıl).
+- [Sık sorulan sorular](https://avrupapro.com/sss/)
+
+## Meslekler
+- [Mesleğe göre yol haritaları](https://avrupapro.com/meslekler/): her meslek sayfasında denklik, Almanca seviyesi, vize yolu, adım adım yol haritası, örnek ilan ve uygun paketler var. Sayfalardaki ilanlar örnek ilandır, güncel açık pozisyon listesi değildir.
+- [Almanya’da hemşire olarak çalışmak](https://avrupapro.com/meslekler/hemsire/): Türkiye’de aldığın hemşirelik eğitimiyle Almanya’da hemşire olarak çalışabilirsin, ama önce diplomanın tanınması ve meslek unvanını kullanma izni gerekir.
+- [Almanya’da fizyoterapist olarak çalışmak](https://avrupapro.com/meslekler/fizyoterapist/): Fizyoterapist olarak Almanya’da çalışmak için diplomanın tanınması gerekir: fizyoterapi, denkliğin şart olduğu sağlık meslekleri arasında.
+- [Almanya’da ergoterapist olarak çalışmak](https://avrupapro.com/meslekler/ergoterapist/): Ergoterapist olarak Almanya’da çalışmak için de denklik gerekiyor; ergoterapi, düzenlenmiş sağlık meslekleri arasında.
+- [Almanya’da tır şoförü olarak çalışmak](https://avrupapro.com/meslekler/tir-soforu/): Türkiye’den Almanya’da tır şoförü olmak için genelde iki şey gerekir: Alman (AB) CE ehliyeti ve Code 95 meslekî yeterliliği.
+- [Almanya’da depo görevlisi olarak çalışmak](https://avrupapro.com/meslekler/depo-gorevlisi/): Depo görevlisi ya da lojistik personeli olarak Almanya’da çalışmak için denklik zorunlu değil.
+- [Almanya’da elektrikçi olarak çalışmak](https://avrupapro.com/meslekler/elektrikci/): Elektrikçi olarak Almanya’da çalışmak için denklik zorunlu değil, ama meslek lisesi ya da kalfa belgesiyle gidiyorsan birçok vize türü tam denklik istiyor.
+- [Almanya’da fiber optik teknisyeni olarak çalışmak](https://avrupapro.com/meslekler/fiber-optik-teknisyeni/): Fiber optik ya da FTTH kablo döşeme teknisyeni olarak Almanya’da çalışmak için denklik zorunlu değil.
+- [Almanya’da aşçı olarak çalışmak](https://avrupapro.com/meslekler/asci/): Aşçı olarak Almanya’da çalışmak için denklik zorunlu değil, ama meslek lisesi ya da kalfa/usta belgesiyle gidiyorsan birçok vize türü tam denklik istiyor.
+- [Almanya’da barista olarak çalışmak](https://avrupapro.com/meslekler/barista/): Barista olarak Almanya’da çalışmak için denklik zorunlu değil.
+
+## Rehber
+- [Mesleki denklik (Anerkennung)](https://avrupapro.com/rehber/almanya-mesleki-denklik/)
+- [Fırsat Kartı şartları](https://avrupapro.com/rehber/firsat-karti-sartlari/)
+- [AB Mavi Kart şartları](https://avrupapro.com/rehber/almanya-mavi-kart/)
+- [Almanya'da hemşire olarak çalışmak](https://avrupapro.com/rehber/almanyada-hemsire-olarak-calismak/)
+- [Almanya'da tır şoförü olmak](https://avrupapro.com/rehber/almanyada-tir-soforu-olmak/)
+
+## Kurumsal
+- [Hakkımızda](https://avrupapro.com/hakkimizda/)
+- [Ücretsiz göç analizi](https://avrupapro.com/ucretsiz-goc-analizi/)

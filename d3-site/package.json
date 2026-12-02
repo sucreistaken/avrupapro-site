@@ -1,0 +1,13 @@
+{
+  "name": "avrupapro-d3-site",
+  "private": true,
+  "description": "AvrupaPRO D3 mockup site built on the U.S. Web Design System (USWDS)",
+  "scripts": {
+    "build": "sass --load-path=node_modules/@uswds/uswds/packages --style=compressed --no-source-map theme.scss build/uswds.css && python3 build.py && node purge.mjs"
+  },
+  "devDependencies": {
+    "@uswds/uswds": "3.14.0",
+    "purgecss": "^7.0.2",
+    "sass": "1.108.2"
+  }
+}

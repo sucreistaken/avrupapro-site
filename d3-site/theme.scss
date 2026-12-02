@@ -1,0 +1,98 @@
+// USWDS theme for AvrupaPRO: logo red / orange / yellow, ink #22252b, Public Sans.
+@use "uswds-core" with (
+  $theme-image-path: "../uswds-img",
+  $theme-font-path: "../fonts",
+  $theme-show-notifications: false,
+  $theme-show-compile-warnings: false,
+  $theme-font-type-sans: "public-sans",
+  $theme-font-role-heading: "sans",
+  $theme-font-role-body: "sans",
+  $theme-font-role-ui: "sans",
+  $theme-font-role-alt: "sans",
+  $theme-font-weight-semibold: 600,
+  $theme-body-font-size: "md",
+  $theme-style-body-element: true,
+  $theme-global-link-styles: true,
+  $theme-global-paragraph-styles: true,
+  $theme-global-content-styles: true,
+  $theme-color-primary-lighter: #fde7e5,
+  $theme-color-primary-light: #f2938e,
+  $theme-color-primary: #d9302b,
+  $theme-color-primary-vivid: #fa3a36,
+  $theme-color-primary-dark: #b92622,
+  $theme-color-primary-darker: #7a1714,
+  $theme-color-secondary-lighter: #ffead9,
+  $theme-color-secondary-light: #fdb37a,
+  $theme-color-secondary: #fc7c1e,
+  $theme-color-secondary-vivid: #fc7c1e,
+  $theme-color-secondary-dark: #c25a0a,
+  $theme-color-secondary-darker: #823c05,
+  $theme-color-accent-warm-lighter: #fff3cc,
+  $theme-color-accent-warm-light: #ffdc6e,
+  $theme-color-accent-warm: #febe06,
+  $theme-color-accent-warm-dark: #d49d00,
+  $theme-color-accent-warm-darker: #8a6600,
+  $theme-color-base-lightest: #f4f4f2,
+  $theme-color-base-lighter: #e6e5e1,
+  $theme-color-base-light: #b1b4b6,
+  $theme-color-base: #71757d,
+  $theme-color-base-dark: #4f535b,
+  $theme-color-base-darker: #383b42,
+  $theme-color-base-darkest: #22252b,
+  $theme-color-base-ink: #22252b,
+  $theme-color-info-lighter: #f4f4f2,
+  $theme-color-info-light: #dfe1e2,
+  $theme-color-info: #71757d,
+  $theme-color-info-dark: #4f535b,
+  $theme-color-info-darker: #22252b,
+  $theme-link-color: "primary-dark",
+  $theme-link-visited-color: "primary-darker",
+  $theme-focus-color: "ink",
+  $theme-button-border-radius: "md",
+  $theme-card-border-radius: "md",
+  $theme-header-max-width: "desktop-lg",
+  $theme-grid-container-max-width: "desktop-lg",
+  $theme-footer-max-width: "desktop-lg"
+);
+// Only the USWDS packages the pages use (the full bundle was 600 KB).
+@forward "uswds-global";
+@forward "uswds-helpers";
+@forward "uswds-typography";
+@forward "uswds-fonts";
+@forward "usa-accordion";
+@forward "usa-alert";
+@forward "usa-breadcrumb";
+@forward "usa-button";
+@forward "usa-card";
+@forward "usa-checkbox";
+@forward "usa-collection";
+@forward "usa-combo-box";
+@forward "usa-error-message";
+@forward "usa-fieldset";
+@forward "usa-footer";
+@forward "usa-form";
+@forward "usa-form-group";
+@forward "usa-header";
+@forward "usa-hint";
+@forward "usa-icon";
+@forward "usa-icon-list";
+@forward "usa-input";
+@forward "usa-intro";
+@forward "usa-label";
+@forward "usa-layout-grid";
+@forward "usa-legend";
+@forward "usa-link";
+@forward "usa-list";
+@forward "usa-nav";
+@forward "usa-process-list";
+@forward "usa-prose";
+@forward "usa-radio";
+@forward "usa-section";
+@forward "usa-select";
+@forward "usa-sidenav";
+@forward "usa-skipnav";
+@forward "usa-step-indicator";
+@forward "usa-summary-box";
+@forward "usa-table";
+@forward "usa-tag";
+@forward "uswds-utilities";

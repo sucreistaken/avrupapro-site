@@ -1,0 +1,15 @@
+# Whitelist: only the D3 site generator, its image inputs and the built static site are tracked.
+/*
+!/.gitignore
+!/README.md
+!/d3-site/
+!/mockups-v3/
+/mockups-v3/*
+!/mockups-v3/img/
+!/mockups-v3/d3/
+/mockups-v3/img/hamburg-720.mp4
+d3-site/node_modules/
+d3-site/build/
+__pycache__/
+.DS_Store
+d3-site/rehber/BRIEF.md
