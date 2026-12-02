@@ -698,3 +698,25 @@ img { max-width: 100%; }
 @media (min-width: 40em) { .ap-routes tbody th { width: 16%; } .ap-routes td:nth-child(2) { width: 34%; } }
 @media (max-width: 39.99em) { .ap-routes th, .ap-routes td { width: 100%; padding-top: .5rem; padding-bottom: .5rem; } .ap-routes tbody th { padding-top: 1.25rem; } }
 .ap-routes .usa-list li { margin-bottom: .25rem; max-width: none; }
+
+/* Phone: the home hero fits the first screen (headline, quick check and its button), the promo bar is one line. */
+@media (max-width: 39.99em) {
+  .ap-promo { padding: .4rem 1rem; font-size: .875rem; }
+  .ap-promo__x { display: none; }
+  .ap-hero__in { padding-top: 1.1rem; padding-bottom: 1.25rem; gap: .9rem; }
+  .ap-hero h1 { margin-bottom: .4rem; font-size: 1.85rem; }
+  .ap-hero__lead { font-size: 1rem; max-width: none; }
+  .ap-qc { padding: .85rem .8rem .95rem; }
+  .ap-qc .usa-legend { margin-top: .7rem; font-size: .95rem; }
+  .ap-qc__grid, .ap-qc__list { gap: .35rem; margin-top: .35rem; }
+  .ap-qc .usa-radio__input--tile + .usa-radio__label { padding: .5rem .55rem .5rem 2.05rem; font-size: .93rem; }
+  .ap-qc .usa-radio__label::before { left: .65rem; }
+  .ap-qc .usa-button { margin-top: .8rem; padding: .85rem 1rem; font-size: 1.15rem; }
+}
+/* Floating call to action, bottom right on phones and tablets; site.js shows it once the page's own CTA is off screen. */
+.ap-fab { display: none; }
+@media (max-width: 63.99em) {
+  .ap-fab { position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 300; display: inline-flex; align-items: center; gap: .5rem; width: auto; margin: 0; padding: .85rem 1.1rem; font-size: 1rem; box-shadow: 0 8px 24px rgb(0 0 0 / 28%); transform: translateY(calc(100% + 2rem)); visibility: hidden; transition: transform .25s ease, visibility 0s .25s; }
+  .ap-fab.is-on { transform: none; visibility: visible; transition: transform .25s ease; }
+  .ap-fab .usa-icon { width: 1.25rem; height: 1.25rem; }
+}

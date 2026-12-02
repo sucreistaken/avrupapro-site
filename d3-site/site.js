@@ -388,4 +388,17 @@
     prev.addEventListener('click', () => show(Math.max(0, i - 1)));
     review.addEventListener('click', (e) => { const b = e.target.closest('[data-go]'); if (b) { fromCheck = true; show(Number(b.dataset.go)); } });
   }
+
+  // Floating CTA: hidden at the top of the page and while the hero, the price calculator (it has its own sticky bar) or the footer is on screen.
+  const fab = $('[data-fab]');
+  if (fab) {
+    const seen = new Set(), blockers = $$('[data-vh], [data-quote], .usa-footer');
+    const sync = () => fab.classList.toggle('is-on', scrollY > 300 && seen.size === 0);
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target))); sync(); });
+      blockers.forEach((el) => io.observe(el));
+    }
+    addEventListener('scroll', sync, { passive: true });
+    sync();
+  }
 })();
